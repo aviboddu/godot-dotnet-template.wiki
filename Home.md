@@ -11,7 +11,7 @@ Welcome to the godot-dotnet-template wiki! This will describe the API of all rel
 * [Miscellaneous](./Miscellaneous)
 
 ### UI
-* Main Menu
-* Settings
-* Pause Menu
-* Loading Screen
+* [Main Menu](./Main-Menu)
+* [Settings](./Settings)
+* [Pause Menu](./Pause-Menu)
+* [Loading Screen](./Loading-Screen)
