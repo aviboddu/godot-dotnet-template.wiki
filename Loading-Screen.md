@@ -1,0 +1,1 @@
+The loading screen will display the loading progress as a new scene loads
