@@ -1,0 +1,1 @@
+The Configuration is an autoloaded singleton. It will load the config file at `./config.ini` and provides information about the config, for use by other managers. It also allows setting new values in the configuration, and will automatically save it atomically in a non-blocking manner. There is the option to flush as well if one wants to save any changes immediately.
