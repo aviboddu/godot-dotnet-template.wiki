@@ -8,6 +8,7 @@ Welcome to the godot-dotnet-template wiki! This will describe the API of all rel
 * [Input Manager](./Input-Manager)
 * [Math Utils](./Math-Utils)
 * [Configuration](./Configuration)
+* [Miscellaneous](./Miscellaneous)
 
 ### UI
 * Main Menu
