@@ -1,6 +1,7 @@
 Welcome to the godot-dotnet-template wiki! This will describe the API of all relevant classes in the template
 
 ### Utilities
+* Logger
 * [Audio Manager](../Audio-Manager)
 * Video Manager
 * Scene Manager
