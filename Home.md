@@ -6,9 +6,8 @@ Welcome to the godot-dotnet-template wiki! This will describe the API of all rel
 * [Video Manager](./Video-Manager)
 * [Scene Manager](./Scene-Manager)
 * [Input Manager](./Input-Manager)
-* Math Utils
-* Configuration
-* Settings
+* [Math Utils](./Math-Utils)
+* [Configuration](./Configuration)
 
 ### UI
 * Main Menu
