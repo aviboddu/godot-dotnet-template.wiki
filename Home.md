@@ -3,9 +3,9 @@ Welcome to the godot-dotnet-template wiki! This will describe the API of all rel
 ### Utilities
 * [Logger](./Logger)
 * [Audio Manager](./Audio-Manager)
-* Video Manager
-* Scene Manager
-* Input Manager
+* [Video Manager](./Video-Manager)
+* [Scene Manager](./Scene-Manager)
+* [Input Manager](./Input-Manager)
 * Math Utils
 * Configuration
 * Settings
