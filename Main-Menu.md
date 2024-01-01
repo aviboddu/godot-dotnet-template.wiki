@@ -1,0 +1,1 @@
+The Main Menu is the class first loaded, which contains an exit button, a button to open settings and several `LoadScene` buttons.
