@@ -1,0 +1,1 @@
+The Scene Manager is an autoloaded singleton. It contains one public static method `ChangeScene(string sceneToLoad)`. This method will load the new scene in a multithreaded way with a loading screen.
